@@ -22,8 +22,7 @@ CAL-BRIDGE provides multiple tools for capturing and sharing best practices from
 * Higher cost & complexity but fully customizable.  
 
 
-**How to Capture Best Practices**
- 
+## **How to Capture Best Practices**
 Every procurement should have a Best Practices Discussion to document key takeaways.   
 
 Key Questions to Answer:  
@@ -35,18 +34,15 @@ Key Questions to Answer: 
   
   
 
-**Who Should Participate in using CAL-BRIDGE?**
-
+## **Who Should Participate in using CAL-BRIDGE?**
 * Internal Team Members (Procurement, IT, Business Units)   
 * Other Agencies (as CAL-BRIDGE expands)    
 
-**When to Discuss?**  
-
+## **When to Discuss?**  
 Once per month or after major procurements.  
 Consider using a simple checklist or survey to standardize responses.   
 
-**Implementation: Step-by-Step**
-
+## **Implementation: Step-by-Step**
 Start small and scale up as your agency is ready.  
 
 **Step 1: Build Your Tracking System**  
@@ -72,14 +68,12 @@ Start small and scale up as your agency is ready. 
 1. Connect with the CDT EA Forum to contribute at a state level. 
 1. Ensure best practices and best practices inform future decisions across agencies.
 
-**Maintaining & Improving CAL-BRIDGE**  
-
+## **Maintaining & Improving CAL-BRIDGE**  
 1. Annual Review & Audits – Ensure your agency is consistently using CAL-BRIDGE.  
 1. Feedback Collection – Gather input to improve the framework.  
 1. Update & Expand – Adapt CAL-BRIDGE for new procurement types.  
 1. Backup Your Data – Keep procurement records secure & accessible.  
    
 
-**Final Thoughts**
-
+## **Final Thoughts**
 CAL-BRIDGE is not just a system—it’s a culture shift toward smarter, more efficient IT procurements. The more agencies contribute, the more valuable it becomes for everyone. Let’s bridge the gap and build better technology solutions together!   
