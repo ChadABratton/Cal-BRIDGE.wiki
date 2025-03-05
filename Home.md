@@ -1,6 +1,6 @@
 **Welcome to the Cal-BRIDGE Playbook!**
 
-A Simple Guide to Using CAL-BRIDGE for Cloud Services Procurement & Best Practices 
+A Simple Guide to Using CAL-BRIDGE for Cloud Services Procurement, Market Research & Best Practices
 
 **What is Cal-BRIDGE?**
 
