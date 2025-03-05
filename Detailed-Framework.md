@@ -73,9 +73,7 @@ Start small and scale up as your agency is ready. 
 1. Connect with the CDT EA Forum to contribute at a state level. 
 1. Ensure best practices and best practices inform future decisions across agencies.
 
-  
-
-**5. Maintaining & Improving CAL-BRIDGE**  
+**Maintaining & Improving CAL-BRIDGE**  
 
 1. Annual Review & Audits – Ensure your agency is consistently using CAL-BRIDGE.  
 1. Feedback Collection – Gather input to improve the framework.  
