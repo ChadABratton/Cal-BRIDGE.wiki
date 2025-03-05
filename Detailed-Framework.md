@@ -3,7 +3,6 @@
 CAL-BRIDGE provides multiple tools for capturing and sharing best practices from cloud services procurement. Choose the method that works best for your agency:  
 
 ## **Tracking System Options:**  
-     
 1. Microsoft Excel (Fast & Flexible)  
 
 * Easy to implement with pre-made templates.   
