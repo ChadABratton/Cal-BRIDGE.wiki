@@ -19,6 +19,6 @@ CAL-BRIDGE is an agency-wide knowledge-sharing framework designed to help Califo
 1. **Breaks Down Silos** – Departments collaborate instead of working in isolation.  
 1. **Scalable** – Start small and grow as your organization is ready.  
 
-**Want more information? See CAL-BRIDGE[Detailed Framework](https://github.com/ChadABratton/Cal-BRIDGE/wiki/Detailed-Framework)**
+**Want more information? See CAL-BRIDGE [Detailed Framework](https://github.com/ChadABratton/Cal-BRIDGE/wiki/Detailed-Framework)**
 
 
