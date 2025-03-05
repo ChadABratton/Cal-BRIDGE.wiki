@@ -47,7 +47,7 @@ Once per month or after major procurements. 
 Consider using a simple checklist or survey to standardize responses.   
 
 **Implementation: Step-by-Step**
-  
+
 Start small and scale up as your agency is ready.  
 
 **Step 1: Build Your Tracking System**  
