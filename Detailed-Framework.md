@@ -24,7 +24,7 @@ CAL-BRIDGE provides multiple tools for capturing and sharing best practices from
 
 
 **How to Capture Best Practices**
-  
+ 
 Every procurement should have a Best Practices Discussion to document key takeaways.   
 
 Key Questions to Answer:  
