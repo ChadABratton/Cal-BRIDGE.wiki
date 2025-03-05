@@ -1,6 +1,9 @@
-**Welcome to the Cal-BRIDGE wiki!**
+**Welcome to the Cal-BRIDGE Playbook!**
+A Simple Guide to Using CAL-BRIDGE for Cloud Services Procurement & Best Practices 
 
 **What is Cal-BRIDGE? **
+CAL-BRIDGE is an agency-wide knowledge-sharing framework designed to help California state agencies make smarter, faster decisions around cloud service adoption and IT tool selection. Cal-BRIDGE templates enable state entities to search for tools and best practices from other departments, reducing redundancy and improving efficiency. Instead of starting from scratch, agencies can leverage insights from peers who have already implemented similar solutions.  
+
 
 **Quick Setup Guide:**
 1. Download the [excel template](https://github.com/ChadABratton/Cal-BRIDGE/raw/refs/heads/main/Cal-BRIDGE%20Excel%20Template%20-%203-03-2025.xlsx)
