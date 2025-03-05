@@ -1,4 +1,4 @@
-# **How CAL-BRIDGE Works:**  
+# How CAL-BRIDGE Works:  
 
 CAL-BRIDGE provides multiple tools for capturing and sharing best practices from cloud services procurement. Choose the method that works best for your agency:  
 
