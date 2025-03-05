@@ -14,7 +14,7 @@ CAL-BRIDGE is an agency-wide knowledge-sharing framework designed to help Califo
 1. Start using Cal-BRIDGE for your market research needs. Once data is populated, you can streamline your departments tool review and approval process and more efficiently research tools that solve a specific business need, and understand what gas worked well for other departments. 
 
 **Why use CAL-BRIDGE?**  
-1. **Saves Time** – Learn from other agencies’ successes (and failures).  
+1. **Saves Time** – Learn from other departments successes (and failures).  
 1. **Standardizes Knowledge Sharing** – Consistent tracking across agencies.  
 1. **Breaks Down Silos** – Departments collaborate instead of working in isolation.  
 1. **Scalable** – Start small and grow as your organization is ready.  
