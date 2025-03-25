@@ -6,7 +6,7 @@ A Simple Guide to Using CAL-BRIDGE for Cloud Services Procurement, Market Resear
 
 CAL-BRIDGE is an agency-wide knowledge-sharing framework designed to help California state agencies make smarter, faster decisions around cloud service adoption and IT tool selection. Cal-BRIDGE templates enable state entities to search for tools and best practices from other departments, reducing redundancy and improving efficiency. Instead of starting from scratch, agencies can leverage insights from peers who have already implemented similar solutions.  Cal-BRIDGE is NOT Cal-E Procure!! This framework captures more data around best practices and GenAI use cases.​ 
 
-[![CAL-BRIDGE Video](https://github.com/ChadABratton/Cal-BRIDGE/blob/main/image%20(8).png)](https://www.youtube.com/watch?v=7oorJm1d9_U)
+[![CAL-BRIDGE Video](https://github.com/ChadABratton/Cal-BRIDGE/blob/main/image%20(8).png)](https://www.youtube.com/watch?v=9fXVerAmlu8)
 
 
 
