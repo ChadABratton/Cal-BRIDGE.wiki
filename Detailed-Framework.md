@@ -1,6 +1,6 @@
 # How CAL-BRIDGE Works:  
 
-CAL-BRIDGE provides multiple tools for capturing and sharing best practices from cloud services procurement. Choose the method that works best for your agency:  
+CAL-BRIDGE provides multiple options for capturing and sharing best practices from cloud services procurement. Choose the method that works best for your agency:  
 
 ## **Tracking System Options:**  
 1. Microsoft Excel (Fast & Flexible)  
@@ -68,7 +68,7 @@ Start small and scale up as your agency is ready. 
 1. Connect with the CAL_BRIDGE Community forum to share across departments and agences. 
 1. Ensure best practices and inform future decisions across agencies.
 
-## **Maintaining & Improving CAL-BRIDGE**  
+## **Maintenance**  
 1. Annual Review & Audits – Ensure your agency is consistently using CAL-BRIDGE.  
 1. Feedback Collection – Gather input to improve the framework.  
 1. Update & Expand – Adapt CAL-BRIDGE for new procurement types.  
