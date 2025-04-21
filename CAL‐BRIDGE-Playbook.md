@@ -8,7 +8,8 @@ CAL-BRIDGE is an agency-wide knowledge-sharing framework designed to help Califo
 
 [![CAL-BRIDGE Video](https://github.com/ChadABratton/Cal-BRIDGE/blob/main/image%20(8).png)](https://www.youtube.com/watch?v=9fXVerAmlu8)
 
-
+**Community of Practice**
+1. Sign up [here](https://docs.google.com/forms/d/e/1FAIpQLScnSptdsOtRm_S9YkQjGf2eQ-5hIfO7YhmtIH6JPK85oXI47g/viewform?usp=header) to join our Community of Practice.
 
 **Quick Setup Guide:**
 1. Download the [Excel template](https://github.com/ChadABratton/Cal-BRIDGE/raw/refs/heads/main/Cal-BRIDGE%20Excel%20Template%20-%203-03-2025.xlsx)
